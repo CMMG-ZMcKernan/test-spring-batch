@@ -1,0 +1,15 @@
+spring:
+    main:
+        web-application-type: none
+    application:
+        name: "it-support-ticket-service"
+    batch:
+        job:
+            enabled: true
+    output:
+        ansi:
+            enabled: ALWAYS
+    
+logging:
+    level:
+        root: INFO
